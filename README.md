@@ -107,5 +107,5 @@ Distributed under the MIT License. Blue Archive assets and inspirations belong t
 
 ---
 
-##Repo where I get widgets
+##Repo where I get widgets and ported it
 https://github.com/m89wppy/BlueOS
