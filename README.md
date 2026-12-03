@@ -103,4 +103,9 @@ Grab the pre-built, signed APK directly from the [Releases](https://github.com/X
 ---
 
 ## 📜 License
-Distributed under the MIT License. Blue Archive assets and inspirations belong to NEXON Games & Yostar.
+Distributed under the MIT License. Blue Archive assets and inspirations belong to NEXON Games & Yostar & m89wppy.
+
+---
+
+##Repo where I get widgets
+https://github.com/m89wppy/BlueOS
